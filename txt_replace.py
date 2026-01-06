@@ -1,8 +1,5 @@
 import sys
-from settings import replacements
-
-input_path = "input.txt"
-output_path = "output.txt"
+from replacements import REPLACEMENTS, INPUT_PATH, OUTPUT_PATH
 
 def perform_replacements(text, replacements):
     for old, new in replacements:
@@ -29,5 +26,5 @@ def main(input_file, output_file, replacements):
     print(f"Replacements complete. Modified text saved to '{output_file}'.")
 
 if __name__ == "__main__":    
-    main(input_path, output_path, replacements)
+    main(INPUT_PATH, OUTPUT_PATH, REPLACEMENTS)
 
