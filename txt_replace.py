@@ -25,6 +25,5 @@ def main(input_file, output_file, replacements):
         sys.exit(1)
     print(f"Replacements complete. Modified text saved to '{output_file}'.")
 
-if __name__ == "__main__":    
+if __name__ == "__main__":
     main(INPUT_PATH, OUTPUT_PATH, REPLACEMENTS)
-
