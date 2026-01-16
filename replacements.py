@@ -2,15 +2,11 @@ INPUT_PATH = "input.txt"
 OUTPUT_PATH = "output.txt"
 
 REPLACEMENTS = [
-    # Escape double quotes that already exist in text
-    ('"', r'\"'),
-    # Mark real newlines so we can find consecutive ones later
-    ('\n', '\nPLACEHOLDER_NEWLINE\n'),
-    # Turn two consecutive newlines + placeholder into our JSON structure
-    ('\nPLACEHOLDER_NEWLINE\nPLACEHOLDER_NEWLINE\n', '''\
-"
-{"label": "h3", "text": "1"}
-{"label": "p", "text": "'''),
-    # Example of something more complex - literal text including quotes and backslashes
-    ('TODO: fix later', r'replaced \"content\" with \\backslashes\\'),
-]
+    ('\n\n', '\n'),
+    ('Skip to content\n', ''),
+    ('Chat history\n', ''),
+    ('\nDocument\n', '\n'),
+    ('You said:\n', 'User:\n'),
+    ('\nUser:\n', '\n\n---\n\nUser:\n'),
+    ('\nChatGPT said:\n', '\n\n---\n\nAssistant:\n')
+    ]
